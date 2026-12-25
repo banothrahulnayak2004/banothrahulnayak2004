@@ -28,19 +28,32 @@ I'm a computer science student who turns ideas into working digital products. I 
 ## 🚀 Featured Projects
 
 ### 📈 [QuantumEdge AI: Real-Time Stock Analytics](https://github.com/banothrahulnayak2004/ai-real-time-stock-analytics-platform)
+**[🔗 Live Demo](https://quantumedge-ai.vercel.app)** · [Source Code](https://github.com/banothrahulnayak2004/ai-real-time-stock-analytics-platform)
+
 Multi-provider market data, interactive charts, technical indicators, multi-portfolio accounting and experimental walk-forward forecasting, with local AI streaming (Ollama), RAG-based document retrieval and the **JACK** voice assistant.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `FastAPI` `Python` `PostgreSQL` `JWT` `Ollama` `Lightweight Charts` `ECharts` `Recharts`
 
 ### 🤖 [Nexora AI: Private AI Workspace](https://github.com/banothrahulnayak2004/Nexora-AI)
+**[🔗 Live Demo](https://nexora-ai-pearl-delta.vercel.app)** · [Source Code](https://github.com/banothrahulnayak2004/Nexora-AI)
+
 Conversation history, streamed responses, Ollama or OpenAI-compatible providers, no sign-up, multiple themes, adjustable text size and reduced motion.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `FastAPI` `Python` `Ollama` `PostgreSQL` `Framer Motion` `Three.js`
 
 ### 🌦️ [Aster Forecast Workspace](https://github.com/banothrahulnayak2004/AI-Aster-Forecast)
+**[🔗 Live Demo](https://ai-aster-forecast.vercel.app)** · [Source Code](https://github.com/banothrahulnayak2004/AI-Aster-Forecast)
+
 Responsive forecasting app with server-side Ollama Cloud integration that keeps API keys off the client, plus local Ollama for offline development.
 
 `Next.js` `React` `TypeScript` `FastAPI` `Python` `scikit-learn` `XGBoost` `Prophet` `Pandas` `PostgreSQL` `Vercel`
+
+### 📊 [Lumen AI Data Analyst](https://github.com/banothrahulnayak2004/lumen-ai-data-analyst)
+**[🔗 Live Demo](https://lumen-ai-data-analyst.vercel.app)** · [Source Code](https://github.com/banothrahulnayak2004/lumen-ai-data-analyst)
+
+An AI-powered data analyst app built with Streamlit.
+
+`Python` `Streamlit` `Vercel`
 
 ---
 
@@ -93,6 +106,7 @@ Responsive forecasting app with server-side Ollama Cloud integration that keeps 
 
 | Certificate | Issuer | Date | Verify |
 |---|---|---|---|
+| Microsoft Certified: Azure AI Fundamentals | Microsoft | | [View](https://www.credly.com/badges/6b34ad47-464a-4c98-ac90-24d832d043f5/public_url) |
 | Python 101 for Data Science | IBM (Cognitive Class) | Dec 2026 | [View](https://courses.cognitiveclass.ai/certificates/fe2243494a91452e9eaccc812077d738) |
 | SQL and Relational Databases 101 | IBM (Cognitive Class) | Dec 2026 | [View](https://courses.cognitiveclass.ai/certificates/29a14e2449624cffb16b2638fd9b40d7) |
 | Introduction to Cybersecurity | Cisco | | [View](https://www.credly.com/badges/bedbee2c-91fb-427d-af08-cd6b96940f7b/public_url) |
