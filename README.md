@@ -109,6 +109,9 @@ An AI-powered data analyst app built with Streamlit.
 | Microsoft Certified: Azure AI Fundamentals | Microsoft | | [View](https://www.credly.com/badges/6b34ad47-464a-4c98-ac90-24d832d043f5/public_url) |
 | Python 101 for Data Science | IBM (Cognitive Class) | Dec 2026 | [View](https://courses.cognitiveclass.ai/certificates/fe2243494a91452e9eaccc812077d738) |
 | SQL and Relational Databases 101 | IBM (Cognitive Class) | Dec 2026 | [View](https://courses.cognitiveclass.ai/certificates/29a14e2449624cffb16b2638fd9b40d7) |
+| AWS Certificate 1 | AWS | | [View](https://drive.google.com/file/d/1nroZFsLzrmxVUfxBUCS6hKVmWCUAGzaz/view?usp=sharing) |
+| AWS Certificate 2 | AWS | | [View](https://drive.google.com/file/d/1fNU0Y98wJgg09hEK_V3hU3QgKUvFpQsB/view?usp=sharing) |
+| AWS Certificate 3 | AWS | | [View](https://drive.google.com/file/d/16cg8nRH2SLE-Uw7Yg2uVzPZHan8XpJP5/view?usp=sharing) |
 | Introduction to Cybersecurity | Cisco | | [View](https://www.credly.com/badges/bedbee2c-91fb-427d-af08-cd6b96940f7b/public_url) |
 | SQL (Advanced) | HackerRank | Dec 2026 | [View](https://www.hackerrank.com/certificates/0441110049b3) |
 | SQL (Intermediate) | HackerRank | Dec 2026 | [View](https://www.hackerrank.com/certificates/0a9475eb2006) |
@@ -124,6 +127,7 @@ An AI-powered data analyst app built with Streamlit.
 | Walmart Global Tech | [View](https://www.theforage.com/completion-certificates/prBZoAihniNijyD6d/oX6f9BbCL9kJDJzfg_prBZoAihniNijyD6d_6b2aa94f18e6e04453411639_1798003407343_completion_certificate.pdf) |
 | Hewlett Packard Enterprise (HPE) | [View](https://www.theforage.com/completion-certificates/fgHAi6dLhpRsGKyyN/da2T3WZCbMAJD7bNB_fgHAi6dLhpRsGKyyN_6b2aa94f18e6e04453411639_1798004460361_completion_certificate.pdf) |
 | Tata | [View](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/gMTdCXwDdLYoXZ3wG_ifobHAoMjQs9s6bKS_6b2aa94f18e6e04453411639_1798005406575_completion_certificate.pdf) |
+| Tata (2nd certificate) | [View](https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/MyXvBcppsW2FkNYCX_ifobHAoMjQs9s6bKS_6b2aa94f18e6e04453411639_1798040339108_completion_certificate.pdf) |
 | Commonwealth Bank | [View](https://www.theforage.com/completion-certificates/2sNmYuurxgpFYawco/smwfytX3mcLboA9bf_2sNmYuurxgpFYawco_6b2aa94f18e6e04453411639_1798006209730_completion_certificate.pdf) |
 | Forage program | [View](https://www.theforage.com/completion-certificates/3rjEZnibAFydi6noa/oRMogWRHeewqHzA7u_3rjEZnibAFydi6noa_6b2aa94f18e6e04453411639_1798010862960_completion_certificate.pdf) |
 
